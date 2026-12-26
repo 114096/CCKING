@@ -1,0 +1,35 @@
+{
+    // 使用 IntelliSense 了解相关属性。
+    // 悬停以查看现有属性的描述。
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "调试 图形界面版 (Win32 GUI)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "C:/envquiz/env_quiz_gui.exe",
+            "cwd": "C:/envquiz",
+            "MIMode": "gdb",
+            "miDebuggerPath": "${env:LOCALAPPDATA}/Temp/envquiz_toolchain/mingw/mingw64/bin/gdb.exe",
+            "externalConsole": false,
+            "setupCommands": [
+                { "text": "-enable-pretty-printing", "ignoreFailures": true },
+                { "text": "-gdb-set disassembly-flavor intel", "ignoreFailures": true }
+            ]
+        },
+        {
+            "name": "调试 控制台版",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "C:/envquiz/env_quiz_console.exe",
+            "cwd": "C:/envquiz",
+            "MIMode": "gdb",
+            "miDebuggerPath": "${env:LOCALAPPDATA}/Temp/envquiz_toolchain/mingw/mingw64/bin/gdb.exe",
+            "externalConsole": true,
+            "setupCommands": [
+                { "text": "-enable-pretty-printing", "ignoreFailures": true },
+                { "text": "-gdb-set disassembly-flavor intel", "ignoreFailures": true }
+            ]
+        }
+    ]
+}
